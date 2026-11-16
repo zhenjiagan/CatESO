@@ -131,11 +131,13 @@ python -u main_optimize.py \
 if you find our work helpful, please consider to star the repo and cite our paper 😊
 ```
 @article{gan2026cateso,
-  title={CatESO: Differentiable Enzyme Sequence Optimization Guided by Substrate-Aware kcat Prediction},
+  title={CatESO: Differentiable Enzyme Sequence Optimization Guided by Substrate-Aware K cat Prediction},
   author={Gan, Zhenjia and Xu, Yuzhi and Xu, Junde and Wu, Zhihao and Huang, Juping and Yin, Jiabin and Chen, Guangyong and Zhang, John ZH},
-  journal={bioRxiv},
-  pages={2026--07},
+  journal={Journal of the American Chemical Society},
+  volume={148},
+  number={36},
+  pages={39258--39272},
   year={2026},
-  publisher={Cold Spring Harbor Laboratory}
+  publisher={ACS Publications}
 }
 ```
